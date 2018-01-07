@@ -1,0 +1,6 @@
+[Home](https://github.com/rinusser/UEFIStarter/wiki/Home)  
+[Applications](https://github.com/rinusser/UEFIStarter/wiki/Applications)  
+[Tips](https://github.com/rinusser/UEFIStarter/wiki/Tips)  
+[Ideas](https://github.com/rinusser/UEFIStarter/wiki/Ideas)  
+[Problems](https://github.com/rinusser/UEFIStarter/wiki/Problems)  
+[Contributing](https://github.com/rinusser/UEFIStarter/wiki/Contributing)  
