@@ -1,8 +1,21 @@
-You'll find a description of the included applications here.
+The descriptions of included applications are currently being added slowly.
 
-This will be added with [EFI-15](https://github.com/rinusser/UEFIStarter/issues/15).
 
-## Common
+## General
+
+Executable applications have the (case insensitive) ".efi" file extension. Not all .efi files are applications though,
+the shell will tell you if you're trying to run e.g. a driver.
+
+You can run the applications in the UEFI shell - with or without the .efi extension. Note that if a command built into
+the UEFI shell (e.g. `memmap`) and an application (e.g. `memmap.efi`) share the same name you need to include the ".efi"
+extension if you intend to call the application:
+* `memmap`: built-in command gets executed
+* `memmap.efi`: custom application gets called
+
+(there currently are no applications included that share names with shell built-ins)
+
+
+## Common Features
 
 All applications support command-line parameters. The `-help` argument is always available, it shows the application's
 help screen and quits, for example:

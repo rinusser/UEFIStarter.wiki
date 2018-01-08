@@ -1,5 +1,8 @@
 [Home](https://github.com/rinusser/UEFIStarter/wiki/Home)  
 [Applications](https://github.com/rinusser/UEFIStarter/wiki/Applications)  
+&nbsp;&nbsp;[helloworld](https://github.com/rinusser/UEFIStarter/wiki/helloworld)  
+&nbsp;&nbsp;[quit](https://github.com/rinusser/UEFIStarter/wiki/quit)  
+&nbsp;&nbsp;[cpuid](https://github.com/rinusser/UEFIStarter/wiki/cpuid)  
 [Tips](https://github.com/rinusser/UEFIStarter/wiki/Tips)  
 [Ideas](https://github.com/rinusser/UEFIStarter/wiki/Ideas)  
 [Problems](https://github.com/rinusser/UEFIStarter/wiki/Problems)  
